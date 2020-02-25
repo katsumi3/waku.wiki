@@ -1,4 +1,4 @@
-Welcome to the waku wiki!
+Welcome to the waku wiki! <br>
 wakuwaku.zipを解凍せずにそのままblenderにインストールしてください。 <br>
 平面の内側に枠を付けます。 <br>
 平面の辺に２種類の幅の枠を付けます。 <br>
